@@ -60,8 +60,7 @@ jobs:
             --keep-cname \
             --delay-ms 1500 \
             --retries 10 \
-            --concurrency 12 \
-            --full
+            --concurrency 12
 
       - name: Commit & push
         run: |
