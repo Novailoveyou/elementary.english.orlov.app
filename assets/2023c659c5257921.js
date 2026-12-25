@@ -1,0 +1,1 @@
+"use strict";(globalThis.rspackChunknotion_next||=[]).push([[18434],{48697(e,a,s){s(910939),s(179431),s(575505),s(859775),s(948578),s(746415),s(169e3),s(840975),s(800083),s(775789),s(634205),Symbol("deprecated api name"),Symbol("abstracted api name"),Symbol("info message"),Symbol("warning message")}}]);
